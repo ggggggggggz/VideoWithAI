@@ -1,4 +1,8 @@
 <div align="center">
+  
+面向长视频内容理解的 <strong>Video Agent</strong>。
+
+  
   <p>
     <a href="https://github.com/ggggggggggz/VideoWithAI/stargazers"><img src="https://img.shields.io/github/stars/ggggggggggz/VideoWithAI?style=flat-square" alt="GitHub Stars"></a>
     <img src="https://img.shields.io/badge/Java-21-E76F00?style=flat-square" alt="Java 21">
@@ -13,8 +17,6 @@
 </div>
 
 <div align="center">
-  
-面向长视频内容理解的 <strong>Video Agent</strong>。
 
 VideoWithAI 将长视频转化为可检索、可追溯、可继续追问的结构化知识。
 
