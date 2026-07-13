@@ -15,9 +15,25 @@ VideoWithAI 将长视频转化为可检索、可追溯、可继续追问的结�
 
 ## 项目预览
 
-![VideoWithAI Video Agent 工作台](docs/images/video-agent-workspace.png)
+**登录与注册**
 
-上传视频并输入分析目标后，用户可以查看 Agent 计划、执行阶段、带时间戳证据、结构化结果与质量评估，并继续基于同一视频追问。
+![VideoWithAI 登录与注册](docs/images/login-register.png)
+
+**视频工作台**
+
+![VideoWithAI 视频工作台](docs/images/video-library.png)
+
+**Agent 目标输入**
+
+![VideoWithAI Agent 目标输入](docs/images/agent-compose.png)
+
+**Agent 分析结果**
+
+![VideoWithAI Agent 分析结果](docs/images/agent-result.png)
+
+![VideoWithAI Agent 分析结果](docs/images/agent-result.png)
+
+用户完成登录后，可以上传视频并在工作台管理解析任务；选择视频并输入分析目标后，Agent 会展示结构化结论、时间戳证据、执行计划、阶段轨迹与质量评估，并支持基于同一视频继续追问。
 
 ## 核心功能
 
