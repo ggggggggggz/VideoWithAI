@@ -41,7 +41,9 @@
 
 ![VideoWithAI Agent 分析结果](docs/images/agent-result.png)
 
-![VideoWithAI Agent 分析结果](docs/images/agent-result.png)
+
+
+
 
 用户完成登录后，可以上传视频并在工作台管理解析任务；选择视频并输入分析目标后，Agent 会展示结构化结论、时间戳证据、执行计划、阶段轨迹与质量评估，并支持基于同一视频继续追问。
 
